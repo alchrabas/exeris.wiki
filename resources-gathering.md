@@ -1,4 +1,4 @@
-Resources gathering is, in fact, a sub-group of [[manufacturing|entities manufacturing]].
+Resources gathering is, in fact, a sub-group of [[manufacturing]].
 
 It's a kind of activity which, when finished, produces a certain amount of stackable items. Usually it requires the resource to be available in the area.
 
@@ -31,10 +31,13 @@ When a character gathers resource in proximity of two or more resource points, t
 
 .
 
-### Previous ideas for resource areas (outdated)
+## Previous ideas for resource areas (outdated)
 
 [[images/resources-gathering/siatka-surowcowa.png|alt="Resource pool grid"]]
-(the comment is: "it's worth gathering on the position of red point)
+
+(the comment is: "it's worth gathering on the position of red point).
 
 [[images/resources-gathering/punkty-surowcowe.png]]
+
 A few resource points with gradually decreasing efficiency of gathering from this area. It's also limited by a big resource area.
+It's too complicated.
